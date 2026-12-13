@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aditi Nerkar | AI Engineer</title>
-<meta name="description" content="Aditi Nerkar, AI Engineer in Pune. Agentic RAG, GenAI and full-stack systems delivered for BENTELER at Fraunhofer IEM.">
+<meta name="description" content="Aditi Nerkar, AI Engineer in Pune. Agentic RAG, GenAI and full-stack systems delivered for an industrial manufacturing client at Fraunhofer IEM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -92,35 +92,35 @@ footer{max-width:860px;margin:0 auto;padding:2rem 1.25rem 7rem;color:var(--mut);
 <p class="role">AI Engineer</p>
 <p class="lead">I design and deploy production GenAI systems: agentic RAG pipelines, semantic retrieval and LLM-powered knowledge assistants. I build them end to end, from client requirements to the interface people use.</p>
 <p class="meta">Pune, India. Open to remote, hybrid and on-site roles.</p>
-<div class="btns"><a class="btn p" href="Aditi_Nerkar_CV_AI_Engineer.pdf" download>Download CV</a><a class="btn" href="mailto:aditi.careers.cs@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/aditi-nerkar-428780167">LinkedIn</a></div>
+<div class="btns"><a class="btn p" href="Aditi_Nerkar_CV_AI_Engineer.pdf" download>Download CV</a><a class="btn" href="mailto:aditi.careers.cs@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/aditi-nerkar">LinkedIn</a></div>
 </section>
 
-<section id="impact" data-cue="These numbers come from the two BENTELER projects below.">
+<section id="impact" data-cue="These numbers come from the two projects below.">
 <h2>Impact</h2>
 <dl class="im">
-<div><dt>Under 3 s</dt><dd>answer time of the production knowledge assistant</dd></div>
-<div><dt>95%+</dt><dd>BOM extraction accuracy across ~1,000 CAD drawings</dd></div>
+<div><dt>Under 5 s</dt><dd>answer time of the production knowledge assistant</dd></div>
+<div><dt>95%</dt><dd>BOM extraction accuracy across 1,000+ CAD drawings</dd></div>
 <div><dt>2 days</dt><dd>to roll the containerized assistant out to production</dd></div>
-<div><dt>3.5+ years</dt><dd>across systems, full-stack and AI engineering</dd></div>
+<div><dt>~2 years</dt><dd>building applied AI systems for manufacturing, plus 1.5+ years of DevOps at IBM</dd></div>
 </dl>
 </section>
 
 <section id="work" data-cue="Hover or focus a project and I will tell you what it solved.">
 <h2>Projects</h2>
-<p class="meta">Both were delivered for BENTELER (Industry 4.0 / manufacturing) at Fraunhofer IEM. Details are limited under NDA, so each case study covers the problem, the approach and an architecture view.</p>
+<p class="meta">Both were delivered for an industrial manufacturing client (Industry 4.0) at Fraunhofer IEM. Details are limited under NDA, so each case study covers the problem, the approach and an architecture view.</p>
 <div class="cards" style="margin-top:1.2rem">
-<a class="card" href="#cs-rag" data-hook="This replaced manual document search with a chat assistant that answers in under 3 seconds."><h3>Agentic RAG Knowledge Assistant</h3><p>Natural-language chat over years of best-practice knowledge.</p><p class="tags">Vanna.ai, ChromaDB, PostgreSQL, Azure OpenAI, Docker</p></a>
-<a class="card" href="#cs-cad" data-hook="This turns large CAD drawings into editable Bills of Material with 95%+ accuracy."><h3>Automated BOM Extraction from CAD Drawings</h3><p>Large CAD drawings in, reviewable Bills of Material out, ready for cost and assembly planning.</p><p class="tags">Azure Document Intelligence, React, Tailwind CSS</p></a>
+<a class="card" href="#cs-rag" data-hook="This replaced manual document search with a chat assistant that answers in under 5 seconds."><h3>CARL: The Agentic RAG Knowledge Assistant</h3><p>Natural-language chat over years of best-practice knowledge.</p><p class="tags">Vanna.ai, ChromaDB, PostgreSQL, Azure OpenAI, Docker</p></a>
+<a class="card" href="#cs-cad" data-hook="This turns large CAD drawings into editable Bills of Material with 95% accuracy."><h3>CAD-to-BOM Extraction and Cost-Planning Platform</h3><p>Large CAD drawings in, reviewable Bills of Material out, ready for cost and assembly planning.</p><p class="tags">Azure Document Intelligence, React, Tailwind CSS</p></a>
 </div>
 
 <article id="cs-rag" data-cue="Press Walk me through it and I will step through the architecture.">
-<h3>Agentic RAG Knowledge Assistant</h3>
+<h3>CARL: The Agentic RAG Knowledge Assistant</h3>
 <h4>Problem</h4>
 <p>Project-management and cost-calculation teams found past best practices and lessons learned through manual document search, outreach to managers and static Excel reports.</p>
 <h4>Approach</h4>
-<p>I designed an agentic text-to-SQL RAG system. A Vanna agent plans and calls tools, a retrieval layer matches each question to schema, documentation and example SQL in a ChromaDB knowledge base, and agent memory keeps past question-to-SQL pairs. Records sit in PostgreSQL, chat runs through OpenWebUI, and Azure OpenAI supplies embeddings and chat models. I compared OpenAI and Azure OpenAI APIs, open-source LLMs (Llama, Mistral) and Hugging Face models on accuracy, latency and cost.</p>
+<p>I designed an agentic text-to-SQL RAG system. A Vanna agent plans and calls tools, a retrieval layer matches each question to schema, documentation and example SQL in a ChromaDB knowledge base, and agent memory keeps past question-to-SQL pairs. Records sit in PostgreSQL, chat runs through Open WebUI, and Azure OpenAI supplies embeddings and chat models. I compared OpenAI and Azure OpenAI APIs, open-source LLMs (Llama, Mistral) and Hugging Face models on accuracy, latency and cost.</p>
 <h4>Outcome</h4>
-<p>Answers return in under 3 seconds. The full stack is containerized with Docker, and the production rollout took 2 days.</p>
+<p>Answers return in under 5 seconds. The full stack is containerized with Docker, and the production rollout took 2 days.</p>
 <div class="flow" data-id="rag">
 <p class="cap">Simplified view. Internal names are generalized.</p>
 <div class="fig"></div>
@@ -132,13 +132,13 @@ footer{max-width:860px;margin:0 auto;padding:2rem 1.25rem 7rem;color:var(--mut);
 </article>
 
 <article id="cs-cad" data-cue="Same here: press Walk me through it to see how a drawing becomes a BOM.">
-<h3>Automated BOM Extraction from CAD Drawings</h3>
+<h3>CAD-to-BOM Extraction and Cost-Planning Platform</h3>
 <h4>Problem</h4>
 <p>Cost calculation and manufacturing, welding and assembly planning depended on Bill of Materials data locked inside large, complex CAD drawings.</p>
 <h4>Approach</h4>
-<p>I explored training open-source computer-vision models (YOLOv8), then settled on Azure Document Intelligence with custom chunking-and-rejoining logic for large files. I also designed and built the whole React front end (Tailwind CSS, Ant Design) from Figma and Excalidraw flows.</p>
+<p>I explored training open-source computer-vision models (YOLOv8), then settled on Azure Document Intelligence with custom chunking-and-rejoining logic for large files. I also built the React front end (Tailwind CSS, Ant Design) from Figma and Excalidraw flows.</p>
 <h4>Outcome</h4>
-<p>95%+ extraction accuracy across ~1,000 drawings, in a three-screen workflow: upload, editable BOM review with interactive preview, and Excel/CSV export. The proof of concept led BENTELER to commission the RAG project above.</p>
+<p>95% extraction accuracy across 1,000+ drawings, in a three-screen workflow: upload, editable BOM review with interactive preview, and Excel/CSV export. The proof of concept led the client to commission the RAG project above.</p>
 <div class="flow" data-id="cad">
 <p class="cap">Simplified view of the architecture.</p>
 <div class="fig"></div>
@@ -153,30 +153,33 @@ footer{max-width:860px;margin:0 auto;padding:2rem 1.25rem 7rem;color:var(--mut);
 <section id="experience" data-cue="Fraunhofer IEM first, then two roles at IBM.">
 <h2>Experience</h2>
 <div class="job"><h3>AI Engineer, Fraunhofer IEM</h3><p>Paderborn, Germany. Aug 2024 to May 2026</p>
-<ul><li>Delivered two end-to-end AI solutions for BENTELER: a CAD-to-BOM platform and an agentic RAG assistant.</li>
+<ul><li>Delivered two end-to-end AI solutions for an industrial manufacturing client (Industry 4.0); the first project's proof-of-concept success led the client to commission the second.</li>
 <li>Owned the client relationship: requirements, demos, and turning manufacturing and cost-calculation processes into automated workflows for non-technical stakeholders.</li>
 <li>Worked across the stack: model selection and evaluation, API integrations, retrieval engineering, Docker deployment and React interfaces.</li></ul></div>
 <div class="job"><h3>Infrastructure Specialist, IBM India</h3><p>Mar 2022 to Sep 2022</p>
-<ul><li>Technical point of contact for incident and change management for Marriott Bonvoy, including infrastructure decisions and escalations.</li>
+<ul><li>Technical point of contact for incident and change management for a global hospitality client, including infrastructure decisions and escalations.</li>
 <li>Extended CI/CD and automation practices, reducing manual configuration effort.</li></ul></div>
 <div class="job"><h3>Associate System Engineer, IBM India</h3><p>Feb 2021 to Feb 2022</p>
 <ul><li>Managed CI/CD pipelines (Jenkins, AWS, IBM Cloud) and led incident and change management with ServiceNow.</li>
 <li>Wrote incident reports and worked with stakeholders to resolve issues.</li></ul></div>
 </section>
 
-<section id="skills" data-cue="Grouped into AI, frontend and backend.">
+<section id="skills" data-cue="Grouped by area, from GenAI to DevOps.">
 <h2>Skills</h2>
 <div class="skills">
-<div><b>AI and Generative AI</b>Agentic AI architecture, RAG, LangChain, LlamaIndex, multi-agent tool integration, OpenAI APIs, Azure OpenAI, open-source models (Llama, Mistral), Hugging Face, ChromaDB, prompt engineering, Vanna AI (text-to-SQL), OpenWebUI.</div>
-<div><b>Frontend</b>React.js, Three.js, JavaScript, HTML5/CSS3, Tailwind CSS, Ant Design, Figma, Excalidraw.</div>
-<div><b>Backend and DevOps</b>FastAPI, Python, Docker, CI/CD with Jenkins, AWS, IBM Cloud, ServiceNow ITSM, Linux shell scripting, SQL, PostgreSQL, Tableau.</div>
+<div><b>Generative AI and LLMs</b>RAG, agentic AI and tool integration, LangChain, LlamaIndex, Vanna.ai, OpenAI API, Azure OpenAI Service, open-weight models (Llama, Mistral), Hugging Face, prompt engineering, LLM evaluation.</div>
+<div><b>Document AI and computer vision</b>Azure Document Intelligence, YOLOv8.</div>
+<div><b>Backend and data</b>Python, FastAPI, SQL, PostgreSQL, ChromaDB (vector database), Open WebUI.</div>
+<div><b>Frontend</b>React.js, JavaScript, HTML5/CSS3, Tailwind CSS, Ant Design.</div>
+<div><b>DevOps and cloud</b>Docker, CI/CD (Jenkins), AWS, Azure, IBM Cloud, Linux, shell scripting, ServiceNow.</div>
+<div><b>Design and analytics tools</b>Figma, Excalidraw, Tableau.</div>
 </div>
 </section>
 
 <section id="education" data-cue="Master's at Paderborn, Bachelor's in Pune.">
 <h2>Education</h2>
-<div class="job"><h3>M.Sc. Computer Science, University of Paderborn</h3><p>Oct 2022 to Mar 2026 (coursework, seminars and project work completed)</p>
-<p>Focus: machine learning, deep learning, large language models, usable security and privacy. Seminar on prompt engineering in contemporary LLMs. Project (Apr 2023 to Mar 2024): an integrated Industry 4.0 system combining 3DExperience (Dassault Systems) and SAP S/4HANA.</p></div>
+<div class="job"><h3>M.Sc. Computer Science, University of Paderborn</h3><p>Oct 2022 to Mar 2026 (coursework, seminars and project work completed; degree not completed)</p>
+<p>Focus: artificial intelligence, usable security and privacy. Seminar on prompt engineering in contemporary LLMs. Project (Apr 2023 to Mar 2024): an integrated Industry 4.0 system combining Dassault Systèmes 3DEXPERIENCE and SAP S/4HANA.</p></div>
 <div class="job"><h3>B.E. Computer Science, Savitribai Phule Pune University</h3><p>Jul 2016 to Nov 2020</p></div>
 <p class="meta">Languages: English (proficient), Marathi (native), Hindi (native), German (A1).</p>
 </section>
@@ -184,7 +187,7 @@ footer{max-width:860px;margin:0 auto;padding:2rem 1.25rem 7rem;color:var(--mut);
 <section id="contact" data-cue="Grab my CV or write to me directly.">
 <h2>Contact</h2>
 <p>Reach me here :)</p>
-<div class="btns"><a class="btn p" href="mailto:aditi.careers.cs@gmail.com">aditi.careers.cs@gmail.com</a><a class="btn" href="https://linkedin.com/in/aditi-nerkar-428780167">LinkedIn</a><a class="btn" href="Aditi_Nerkar_CV_AI_Engineer.pdf" download>Download CV</a></div>
+<div class="btns"><a class="btn p" href="mailto:aditi.careers.cs@gmail.com">aditi.careers.cs@gmail.com</a><a class="btn" href="https://linkedin.com/in/aditi-nerkar">LinkedIn</a><a class="btn" href="Aditi_Nerkar_CV_AI_Engineer.pdf" download>Download CV</a></div>
 </section>
 </main>
 <footer><span>&copy; 2026 Aditi Nerkar, Pune, India</span><a href="#top">Back to top</a></footer>
@@ -236,7 +239,7 @@ $('#av').onclick=()=>{if(!on)setOn(true);chooser()};
 if(on&&!ss.g('seen')){ss.s('seen','1');setTimeout(chooser,900)}
 
 /* 2. Architecture walkthrough */
-const NS=[["user",10,42,130,50,"User","","a"],["ui",190,40,220,54,"OpenWebUI chat","user roles and groups","a"],["pipe",420,140,200,50,"Pipeline","guards and request context","n"],["agent",420,215,200,54,"Vanna agent","plans, calls tools, loops","n"],["retr",420,300,200,56,"Retrieval layer","embeds question, adds context","n"],["tools",650,140,190,54,"Tool registry","run SQL, chart, memory","n"],["mem",650,215,190,54,"Agent memory","ChromaDB, question-SQL pairs","d"],["coll",650,300,190,56,"Collector + summarizer","gathers results, writes answer","n"],["db",190,200,200,60,"PostgreSQL","structured project records","d"],["kb",190,300,200,70,"ChromaDB knowledge base","schema, docs, example SQL","d"],["ing",10,200,150,130,"Data ingestion","Excel to JSON|to PostgreSQL, then|chunk and embed|schema, docs, SQL","n"],["emb",420,452,200,48,"Embeddings","text-embedding-3-large","n"],["chat",650,452,190,48,"Chat models","gpt-5, gpt-5.1","n"]];
+const NS=[["user",10,42,130,50,"User","","a"],["ui",190,40,220,54,"Open WebUI chat","user roles and groups","a"],["pipe",420,140,200,50,"Pipeline","guards and request context","n"],["agent",420,215,200,54,"Vanna agent","plans, calls tools, loops","n"],["retr",420,300,200,56,"Retrieval layer","embeds question, adds context","n"],["tools",650,140,190,54,"Tool registry","run SQL, chart, memory","n"],["mem",650,215,190,54,"Agent memory","ChromaDB, question-SQL pairs","d"],["coll",650,300,190,56,"Collector + summarizer","gathers results, writes answer","n"],["db",190,200,200,60,"PostgreSQL","structured project records","d"],["kb",190,300,200,70,"ChromaDB knowledge base","schema, docs, example SQL","d"],["ing",10,200,150,130,"Data ingestion","Excel to JSON|to PostgreSQL, then|chunk and embed|schema, docs, SQL","n"],["emb",420,452,200,48,"Embeddings","text-embedding-3-large","n"],["chat",650,452,190,48,"Chat models","gpt-5, gpt-5.1","n"]];
 const ZN=[[170,10,700,400,"Docker",0,182,26,"start"],[400,110,460,290,"Pipelines server",0,852,128,"end"],[400,425,470,95,"Azure OpenAI (external API)",1,412,441,"start"]];
 const ED=["M140,67H190","M410,67H520V140","M520,190V215","M520,269V300","M620,242H635V167H650","M745,194V215","M745,269V300","M420,328H390","M470,356V452","M745,356V452","M745,140V116H290V200","M160,230H190","M160,315H190"];
 const svg=(NS,ZN,ED,vb,lab,id)=>{
@@ -252,7 +255,7 @@ const ED2=["M120,73H170","M360,78H400","M620,78H650","M265,106V230","M265,286V36
 const W={
 rag:{fig:()=>`<div class="sv">${svg(NS,ZN,ED,530,"Architecture diagram of the agentic RAG knowledge assistant","r")}</div>`,st:[
 ["Setup","Excel records are converted to JSON and loaded into PostgreSQL. Schema, documentation and example SQL are chunked and embedded into the ChromaDB knowledge base.",["ing","db","kb"]],
-["Step 1","The user asks a question in the OpenWebUI chat, which handles user roles and groups.",["user","ui"]],
+["Step 1","The user asks a question in the Open WebUI chat, which handles user roles and groups.",["user","ui"]],
 ["Step 2","The request reaches the pipelines server, where a pipeline applies guards and adds user and request context.",["ui","pipe"]],
 ["Step 3","A multi-tool, user-aware Vanna agent plans the work, calls tools and loops until it has what it needs.",["pipe","agent"]],
 ["Step 4","Before each model call, the retrieval layer embeds the latest question with Azure OpenAI embeddings and pulls matching schema, documentation and example SQL from the knowledge base.",["retr","emb","kb"]],
@@ -260,7 +263,7 @@ rag:{fig:()=>`<div class="sv">${svg(NS,ZN,ED,530,"Architecture diagram of the ag
 ["Step 6","The agent passes SQL, table and text results to the collector and summarizer.",["agent","coll"]],
 ["Step 7","The collector saves a question-to-SQL record back to agent memory.",["coll","mem"]],
 ["Step 8","A second model call, on gpt-5 or gpt-5.1 through Azure OpenAI, writes the final answer.",["coll","chat"]],
-["Step 9","The answer returns to OpenWebUI and the user.",["ui","user"]]]},
+["Step 9","The answer returns to Open WebUI and the user.",["ui","user"]]]},
 cad:{fig:()=>`<div class="sv">${svg(NS2,ZN2,ED2,450,"Architecture diagram of the CAD to BOM extraction platform","c")}</div>`,st:[
 ["Step 1","The user uploads a large, complex CAD drawing on the first screen of the React front end.",["user","up"]],
 ["Step 2","Custom logic splits the drawing into chunks the extraction service can handle.",["up","chunk"]],
